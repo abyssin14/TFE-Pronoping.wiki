@@ -1,1 +1,1 @@
-Welcome to the TFE-Pronoping wiki!
+Bienvenue sur le wiki Pronoping ! 
