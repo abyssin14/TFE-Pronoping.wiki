@@ -1,2 +1,1 @@
-Pestiaux Tristan
-Etudiant en dernière année d'informatique à l'Ephec (Louvain-La-Neuve)
+Pestiaux Tristan, étudiant en dernière année d'informatique à l'Ephec (Louvain-La-Neuve)
